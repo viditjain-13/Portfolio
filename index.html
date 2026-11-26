@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vidit Jain - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+  <div class="top-link">
+    <a href="#bottom">Go to Bottom</a>
+  </div>
+
+  <!-- Header and navigation -->
+  <header class="header">
+    <div class="header-inner container">
+      <a href="#top" class="logo">VJ</a>
+
+      <button class="menu-button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+
+      <nav aria-label="Main navigation">
+        <ul class="menu" id="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#hackathons">Hackathons</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Home -->
+    <section class="section white" id="home">
+      <div class="container home-inner">
+        <div class="home-text">
+          <p class="tagline">First-year Information Technology Student</p>
+          <h1>Hi, I'm <span class="name">Vidit Jain</span></h1>
+          <p>
+            I am studying Information Technology at IIIT Sonepat. I am interested in programming,
+            web development and learning about new technology.
+          </p>
+          <p>I enjoy learning new skills and building projects that help me apply what I learn.</p>
+        </div>
+
+        <!-- The VJ initials show behind the photo if the photo file is missing -->
+        <div class="photo-box">
+          <span class="photo-initials" aria-hidden="true">VJ</span>
+          <img src="MyPhoto.jpeg" alt="Photo of Vidit Jain" id="profile-photo">
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I am pursuing B.Tech in Information Technology at the Indian Institute of Information
+          Technology, Sonepat (IIIT Sonepat). My batch is 2026&ndash;2030.
+        </p>
+        <p>
+          Right now, I am practising C, C++ and Python, and learning how to make websites using
+          HTML, CSS and a little JavaScript. I also want to improve my problem-solving and data
+          structures skills. I am interested in AI too, especially LLMs and AI agents.
+        </p>
+        <p>My aim is to keep learning, make more projects and become a better programmer.</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section white" id="skills">
+      <div class="container">
+        <h2>My Skills</h2>
+        <div class="skills-layout">
+
+          <div class="table-wrap">
+            <table>
+              <tr>
+                <th>Skill</th>
+                <th>My Level</th>
+              </tr>
+              <tr><td>C Programming Language</td><td>Basic</td></tr>
+              <tr><td>C++ Programming Language</td><td>Basic</td></tr>
+              <tr><td>Python Programming Language</td><td>Basic</td></tr>
+              <tr><td>HTML</td><td>Basic</td></tr>
+              <tr><td>CSS</td><td>Basic</td></tr>
+              <tr><td>CSS Flexbox</td><td>Learning</td></tr>
+              <tr><td>CSS Grid</td><td>Learning</td></tr>
+              <tr><td>JavaScript</td><td>Basic</td></tr>
+              <tr><td>Git and GitHub</td><td>Learning</td></tr>
+            </table>
+          </div>
+
+          <div class="skills-side">
+            <div class="card">
+              <h3>Tools</h3>
+              <p>Visual Studio Code, Git, GitHub</p>
+            </div>
+            <div class="card">
+              <h3>Areas of Interest</h3>
+              <ul>
+                <li>Artificial Intelligence</li>
+                <li>Generative AI</li>
+                <li>Large Language Models</li>
+                <li>AI Agents</li>
+                <li>Software Development</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2>My Projects</h2>
+        <div class="card-grid">
+
+          <article class="card">
+            <h3>Python Quiz</h3>
+            <p>
+              A small quiz project made in Python for practising programming basics like
+              conditions, loops and functions. I also used Nova AI to help me while making it.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Bilingual Transcriber</h3>
+            <p>
+              A website project made with Python that is related to converting Hindi and English
+              speech into text. I used Nova AI while working on it and I am still learning more
+              about how it works.
+            </p>
+          </article>
+
+          <article class="card" id="catalyst">
+            <h3>Catalyst Hackathon &ndash; Python Dependency Vulnerability Analysis</h3>
+            <p>
+              Our problem statement was &ldquo;Which vulnerability alerts actually affect a Python
+              project?&rdquo; Our team of three worked on finding which reported vulnerabilities in
+              a project's dependencies really matter for that project, instead of treating every
+              alert the same. We did not give our project a name.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>AI-Assisted Websites</h3>
+            <p>
+              I made two websites with the help of AI tools. I practised HTML, CSS, website
+              structure, layout and styling while doing this. AI tools helped me while making them.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Hackathons and Achievements -->
+    <section class="section white" id="hackathons">
+      <div class="container">
+        <h2>Hackathons and Achievements</h2>
+        <div class="card-grid">
+
+          <article class="card">
+            <h3>Smart India Hackathon 2026</h3>
+            <p><strong>Problem Statement 26117</strong> (team of five)</p>
+            <p>
+              I took part in the college internal round with my team and we got selected for the
+              next round.
+            </p>
+            <p>
+              Our project concept is a &ldquo;Sovereign On-Premise Agentic AI Workbench using
+              Open-Weight Multimodal LLMs for Confidential Industrial Work&rdquo;. Our idea was an AI
+              workbench that could be used with confidential industrial data and works offline.
+              It is a team project, and I did not build the whole thing myself.
+            </p>
+            <p>
+              I got to learn about agentic AI, open-weight multimodal LLMs and AI for confidential
+              industrial data.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Catalyst Hackathon</h3>
+            <p><strong>Team of three</strong></p>
+            <p>
+              I took part in this hackathon with my team and worked on the Python dependency
+              vulnerability analysis problem. You can read more about it in
+              <a href="#catalyst">My Projects</a>.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="table-wrap">
+          <table>
+            <tr>
+              <th>Year</th>
+              <th>Institution</th>
+              <th>Qualification</th>
+              <th>Result</th>
+            </tr>
+            <tr>
+              <td>2026 - Present</td>
+              <td>IIIT Sonepat</td>
+              <td>B.Tech - Information Technology</td>
+              <td>Ongoing</td>
+            </tr>
+            <tr>
+              <td>2024 - 2025</td>
+              <td>LBS Convent School, Kota, Rajasthan</td>
+              <td>Class XII - CBSE</td>
+              <td>76.6%</td>
+            </tr>
+            <tr>
+              <td>2022 - 2023</td>
+              <td>Disha Delphi Public School, Kota, Rajasthan</td>
+              <td>Class X - CBSE</td>
+              <td>93.4%</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <p>vidit.jain013@gmail.com</p>
+        <div class="contact-links">
+          <a href="mailto:vidit.jain013@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/vidit-jain-0b042b414/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/viditjain-13" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="bottom">
+    <p>Made by Vidit Jain &copy; <span id="year">2026</span></p>
+    <a href="#top">Back to Top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
